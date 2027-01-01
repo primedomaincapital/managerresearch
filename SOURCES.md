@@ -15,3 +15,7 @@ All media from Pexels (https://www.pexels.com), free for commercial use under th
 Swapped under the portfolio-wide image audit. Every pick personally verified by Q before swap; Pexels License (free for commercial use). Full provenance: ~/workspace/site-deploy/image-replace/ (batch/round manifests + verification-log.md). Originals backed up in pages-backup-20261020-images/.
 - images/photo3.jpg — Pexels (ID in image-replace manifests)
 - images/photo5.jpg — Pexels (ID in image-replace manifests)
+- photo1.jpg — Pexels photo 20562279 (Pexels License), replaced Jan 1, 2027 quarterly photo audit.
+- photo4.jpg — Pexels photo 7540928 (Pexels License), replaced Jan 1, 2027 quarterly photo audit.
+
+
